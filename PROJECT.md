@@ -1,76 +1,81 @@
-# Digital Marketing & CRM Automation Platform
+# Dual Business: PC Repair Services + Temu Resale
 
 ## Vision
 
-Build a lean, AI-powered digital marketing stack that replaces the need for a traditional agency. Automate CRM, social media management, ad campaigns, and lead nurturing — for both software products and local businesses.
+Run two complementary side businesses using free/cheap marketing tools and AI automation:
+1. **PC Repair Services** — local tech repair for immediate income
+2. **Temu Product Resale** — buy cordless vacuums (and other trending items) from Temu, resell locally for 2-3x markup
 
-## Problem
+## Business Model
 
-- Agencies charge $2-5k+/month for work that can be largely automated
-- Small businesses and indie software makers can't afford agency fees
-- Managing multiple platforms (Facebook, Instagram, Twitter/X, Google) is fragmented and time-consuming
-- Lead capture → CRM → follow-up workflows are tedious to set up manually
+### Business 1: PC Repair Services
+- Fix computers, laptops, phones
+- Charge $50-150 per job
+- 80-90% profit margins (it's your labor)
+- Local clients found via Facebook Marketplace, Craigslist, OfferUp
+- Every repair client = future product buyer
 
-## Solution
+### Business 2: Temu Resale (Cordless Vacuums)
+- Buy cordless vacuums on Temu for ~$25-50
+- Sell locally for $70-150 (2-3x markup)
+- ~$65 profit per unit
+- Target: 10+ units/month = $650+/month profit
+- Expand to other trending items once proven
 
-A documented, repeatable marketing system using best-in-class free/cheap tools, glued together with AI automation:
+### Revenue Targets
 
-1. **CRM & Lead Management** — HubSpot Free / Zoho CRM for contact tracking, pipelines, deal stages
-2. **Social Media Publishing** — Buffer / Meta Business Suite for scheduling across Facebook, Instagram, Twitter/X
-3. **Paid Advertising** — Meta Ads (Facebook + Instagram), Google Ads for local and software promotion
-4. **Email Marketing** — Mailchimp / HubSpot email for drip campaigns and newsletters
-5. **Local SEO** — Google Business Profile, reviews management, local geo-targeting
-6. **Analytics & Reporting** — UTM tracking, conversion pixels, campaign dashboards
-7. **AI Automation** — Claude / AI tools to generate copy, analyze performance, and optimize campaigns
+| Stream | Monthly Target | Profit Margin |
+|--------|---------------|---------------|
+| PC Repairs (10 jobs) | $500-1,500 | 80-90% |
+| Vacuum Sales (10 units) | $700-1,500 | 50-65% |
+| **Combined** | **$1,200-3,000** | **~70%** |
 
-## Target Use Cases
+## Selling Platforms
 
-### Use Case 1: Software Product Launch
-- Landing page with lead capture
-- Social media content calendar
-- Facebook/Instagram ad campaigns targeting ideal users
-- Email drip sequence for signups
-- Product Hunt launch strategy
+1. **Facebook Marketplace** — free listings, biggest local audience, messaging built in
+2. **OfferUp** — strong local marketplace, good for electronics + home goods
+3. **Craigslist** — still solid for local services + product sales
 
-### Use Case 2: Local Business Promotion
-- Google Business Profile optimization
-- Local Facebook/Instagram ads with geo-targeting
-- Review generation system
-- SMS/email follow-up automation
-- Community engagement (Nextdoor, local groups)
-
-## Tech Stack
+## Marketing Stack
 
 | Layer | Tool | Cost |
 |-------|------|------|
 | CRM | HubSpot Free | $0 |
-| Social Scheduling | Buffer Free / Meta Business Suite | $0 |
-| Email Marketing | Mailchimp Free (500 contacts) | $0 |
-| Facebook/IG Ads | Meta Business Suite | $5-10/day |
-| Google Ads | Google Ads | $5-10/day |
-| Local SEO | Google Business Profile | $0 |
-| Analytics | Google Analytics + UTM tracking | $0 |
-| AI Copywriting | Claude | Existing subscription |
-| Automation Glue | Zapier Free (100 tasks/mo) / Make.com | $0 |
+| Listings | Facebook Marketplace + OfferUp + Craigslist | $0 |
+| Social Media | Facebook Business Page + Meta Business Suite | $0 |
+| Paid Ads | Facebook/Instagram Ads (local targeting) | $5-10/day |
+| Local SEO | Google Business Profile (PC repairs) | $0 |
+| AI Copywriting | Claude (listing descriptions, ad copy) | Existing |
+| Inventory Tracking | Spreadsheet / HubSpot deals | $0 |
+
+## Competitive Advantages
+
+- **No middleman** — buy direct from Temu, sell direct to local buyers
+- **Combo upsell** — PC repair clients see your vacuum listings and vice versa
+- **Zero overhead** — no storefront, no employees, no shipping (local pickup/delivery)
+- **AI-powered listings** — Claude writes optimized descriptions that sell
+- **CRM tracking** — know every customer, follow up, get repeat business
 
 ## Project Structure
 
 ```
 agnecy/
-├── PROJECT.md          # This file — project overview
-├── MILESTONES.md       # Phased roadmap with deliverables
-├── campaigns/          # Ad copy, creatives, targeting configs
-├── templates/          # Email templates, social post templates
-├── automations/        # Zapier/Make workflows, CRM automation configs
-├── analytics/          # Tracking setup, UTM conventions, dashboards
-└── docs/               # Guides, SOPs, platform setup notes
+├── PROJECT.md              # This file — business overview
+├── MILESTONES.md           # Phased roadmap with task checklists
+├── deploy.sh               # Quick git commit + push
+├── campaigns/              # Ad copy, listing templates, creatives
+├── templates/              # Marketplace listing templates, message templates
+├── automations/            # CRM workflows, follow-up sequences
+├── analytics/              # Sales tracking, profit calculations
+├── docs/                   # Guides, SOPs, supplier notes
+└── inventory/              # Product tracking, costs, margins
 ```
 
 ## Success Metrics
 
-- CRM set up with lead pipeline and automated follow-ups
-- Social media posting cadence established (3-5x/week)
-- First paid ad campaign live with <$2 cost-per-lead
-- Email list growing with automated welcome sequence
-- Google Business Profile live and collecting reviews (local biz)
-- Software product listed on Product Hunt with launch plan
+- First PC repair client within 1 week
+- First vacuum sold within 2 weeks
+- 10+ sales/month across both businesses by month 2
+- CRM tracking all customers with follow-up system
+- 4.5+ star rating on Google/Facebook reviews
+- Profitable Facebook ad campaign running (<$3 cost per lead)

@@ -1,116 +1,129 @@
 # Milestones & Roadmap
 
-## Phase 1: Foundation Setup (Week 1-2)
+## Phase 1: Get Set Up (Week 1)
 
-### M1.1 — CRM Setup
+### M1.1 — Marketplace Accounts
+- [ ] Set up / optimize Facebook Marketplace profile
+- [ ] Create OfferUp seller account
+- [ ] Create Craigslist account for your city
+- [ ] Write a strong seller bio for each platform
+
+### M1.2 — PC Repair Listings (Go Live ASAP)
+- [ ] Write PC repair service listing (services offered, pricing, area)
+- [ ] Take photos of your workspace / tools / past work
+- [ ] Post on Facebook Marketplace
+- [ ] Post on OfferUp
+- [ ] Post on Craigslist (Services section)
+- [ ] Create a Google Business Profile for PC repair
+
+### M1.3 — Order First Temu Inventory
+- [ ] Research best-selling cordless vacuums on Temu (read reviews, check ratings)
+- [ ] Order 2-3 test units (different models/price points)
+- [ ] Calculate landed cost per unit (item + shipping + tax)
+- [ ] Set target sell prices (aim for 2-3x markup)
+
+### M1.4 — CRM Setup
 - [ ] Create HubSpot Free account
-- [ ] Configure contact properties (name, email, phone, source, interest)
-- [ ] Set up deal pipeline stages: Lead → Contacted → Qualified → Proposal → Won/Lost
-- [ ] Import existing contacts (if any)
-- [ ] Create lead capture forms
-
-### M1.2 — Social Media Accounts
-- [ ] Set up / audit Facebook Business Page
-- [ ] Set up / audit Instagram Business Profile
-- [ ] Set up / audit Twitter/X account
-- [ ] Connect all accounts to Meta Business Suite
-- [ ] Set up Buffer free account and connect platforms
-
-### M1.3 — Analytics Foundation
-- [ ] Set up Google Analytics 4 on website/landing page
-- [ ] Install Meta Pixel on website
-- [ ] Define UTM naming convention (source/medium/campaign)
-- [ ] Create tracking spreadsheet or dashboard
+- [ ] Set up two pipelines: "PC Repair" and "Product Sales"
+- [ ] Configure contact properties (name, phone, source, platform, item interest)
+- [ ] Add deal stages: Lead → Contacted → Sold → Follow-up → Review Asked
 
 ---
 
-## Phase 2: Content & Brand (Week 2-3)
+## Phase 2: First Sales (Week 2-3)
 
-### M2.1 — Brand Assets
-- [ ] Define brand voice and messaging guidelines
-- [ ] Create/organize logo, colors, fonts for social media
-- [ ] Build 5-10 social media post templates (Canva or similar)
-- [ ] Write bio/about copy for all platforms
+### M2.1 — Vacuum Listings
+- [ ] Unbox and test each vacuum (check suction, battery, build quality)
+- [ ] Take high-quality photos (multiple angles, in-use shots, box/packaging)
+- [ ] Write compelling listing descriptions (features, battery life, comparison to $200 brands)
+- [ ] Post on Facebook Marketplace (set competitive price)
+- [ ] Post on OfferUp
+- [ ] Post on Craigslist
+- [ ] Cross-post: share Marketplace listing to local buy/sell Facebook groups
 
-### M2.2 — Content Calendar
-- [ ] Plan 30-day content calendar (3-5 posts/week)
-- [ ] Batch-create first 2 weeks of posts
-- [ ] Schedule posts via Buffer / Meta Business Suite
-- [ ] Define content pillars (educational, promotional, behind-the-scenes, social proof)
+### M2.2 — Listing Optimization
+- [ ] Use Claude to write 3 variations of listing copy (test which gets more views)
+- [ ] Add keywords buyers search for: "cordless vacuum," "stick vacuum," "lightweight vacuum"
+- [ ] Price competitively — check what others sell similar vacuums for locally
+- [ ] Refresh/relist every 3-5 days to stay at the top of search results
 
-### M2.3 — Email Setup
-- [ ] Create Mailchimp free account
-- [ ] Design email template (branded header/footer)
-- [ ] Write 3-email welcome sequence for new leads
-- [ ] Connect lead capture form → Mailchimp list (via Zapier or native integration)
+### M2.3 — PC Repair — Get First Clients
+- [ ] Respond to all inquiries within 1 hour
+- [ ] Offer first-time discount ($10 off) to get reviews rolling
+- [ ] After each job: add customer to CRM, ask for Facebook/Google review
+- [ ] Post before/after photos of repairs (with permission) on your Facebook page
 
 ---
 
-## Phase 3: Paid Advertising (Week 3-4)
+## Phase 3: Marketing & Ads (Week 3-4)
 
-### M3.1 — Facebook/Instagram Ads
+### M3.1 — Facebook Business Page
+- [ ] Create a Facebook Business Page (or use existing)
+- [ ] Add cover photo, profile pic, services, contact info
+- [ ] Post 3-5x per week: product photos, repair before/afters, deals, tips
+- [ ] Join and post in local buy/sell/trade Facebook groups
+
+### M3.2 — First Facebook Ad Campaign
 - [ ] Set up Meta Ads Manager
-- [ ] Define target audiences (demographics, interests, lookalikes)
-- [ ] Create first ad campaign (traffic or lead gen objective)
-- [ ] Write 3 ad copy variations
-- [ ] Design 3 ad creatives (image/video)
-- [ ] Set daily budget ($5-10/day)
-- [ ] Launch and monitor for 3-5 days before optimizing
+- [ ] Create ad for PC repair services (target: your city, 20-55 age, interests: computers/gaming)
+- [ ] Create ad for cordless vacuums (target: your city, 25-55 age, interests: home/cleaning)
+- [ ] Set budget: $5/day per ad
+- [ ] Run for 5 days, check results, optimize
 
-### M3.2 — Google Ads (Local Business)
-- [ ] Set up Google Ads account
-- [ ] Claim and optimize Google Business Profile
-- [ ] Create local search campaign with geo-targeting
-- [ ] Write ad copy with local keywords
-- [ ] Set daily budget ($5-10/day)
-
-### M3.3 — Retargeting
-- [ ] Set up Meta retargeting audience (website visitors)
-- [ ] Create retargeting ad set with different messaging
-- [ ] Set up Google remarketing audience
+### M3.3 — Message Templates
+- [ ] Write quick-reply templates for common inquiries (pricing, availability, meetup location)
+- [ ] Write follow-up message template (sent 2 days after sale — ask for review)
+- [ ] Write "still interested?" template (for leads that went cold)
 
 ---
 
-## Phase 4: Automation & Nurture (Week 4-5)
+## Phase 4: Scale & Optimize (Week 4-6)
 
-### M4.1 — CRM Automations
-- [ ] Auto-assign leads from Facebook forms → HubSpot pipeline
-- [ ] Set up lead scoring (engagement-based)
-- [ ] Create automated email follow-up when lead enters pipeline
-- [ ] Set up task reminders for manual follow-ups
+### M4.1 — Inventory Scaling
+- [ ] Review which vacuum models sold fastest
+- [ ] Order 5-10 units of the best seller
+- [ ] Test 1-2 new product categories (phone accessories, LED lights, gaming accessories)
+- [ ] Track all costs and profits in spreadsheet or HubSpot
 
-### M4.2 — Zapier/Make Workflows
-- [ ] Facebook Lead Ad → HubSpot contact creation
-- [ ] New HubSpot contact → Mailchimp list add
-- [ ] Form submission → Slack/email notification
-- [ ] Weekly campaign performance summary → email
+### M4.2 — Reviews & Reputation
+- [ ] Get 5+ reviews on Google Business Profile (PC repairs)
+- [ ] Get 5+ seller ratings on Facebook Marketplace
+- [ ] Get 5+ ratings on OfferUp
+- [ ] Screenshot and share best reviews on your Facebook page
 
-### M4.3 — Review & Reputation (Local Business)
-- [ ] Set up Google Review request email/SMS template
-- [ ] Create post-purchase review automation
-- [ ] Monitor and respond to reviews weekly
+### M4.3 — CRM Automation
+- [ ] Set up weekly reminder to follow up with past customers
+- [ ] Tag customers by type (PC repair vs product buyer)
+- [ ] Send seasonal promotions to past buyers (holiday deals, spring cleaning = vacuum season)
+- [ ] Track repeat customers and referral sources
+
+### M4.4 — Expand Product Line
+- [ ] Research next Temu products based on what's trending on Marketplace
+- [ ] Test 2-3 new items with small orders
+- [ ] Drop items that don't sell within 2 weeks
+- [ ] Double down on winners
 
 ---
 
-## Phase 5: Optimize & Scale (Week 5+)
+## Phase 5: Grow (Month 2+)
 
-### M5.1 — Performance Analysis
-- [ ] Review ad campaign metrics (CPC, CPL, ROAS)
-- [ ] A/B test ad copy and creatives
-- [ ] Analyze email open/click rates, optimize subject lines
-- [ ] Review CRM pipeline conversion rates
+### M5.1 — Performance Review
+- [ ] Calculate total revenue and profit for month 1
+- [ ] Identify best-selling products and most profitable services
+- [ ] Review ad spend vs revenue (ROAS)
+- [ ] Adjust pricing based on demand
 
 ### M5.2 — Scale What Works
-- [ ] Increase budget on winning ad sets
-- [ ] Expand to new audiences (lookalikes, new interests)
-- [ ] Add new platforms (TikTok, LinkedIn, YouTube)
-- [ ] Explore influencer/partnership marketing
+- [ ] Increase Facebook ad budget on winning campaigns
+- [ ] Expand to neighboring cities/areas
+- [ ] Consider adding delivery option for vacuums (charge $10 extra)
+- [ ] Explore bulk pricing on Temu for best sellers
 
-### M5.3 — Software-Specific: Product Hunt Launch
-- [ ] Prepare Product Hunt listing (tagline, description, media)
-- [ ] Build launch day plan (social posts, email blast, community outreach)
-- [ ] Line up early upvotes and comments
-- [ ] Post-launch: capture momentum with retargeting ads
+### M5.3 — Build a Brand
+- [ ] Create a simple logo and consistent look across all platforms
+- [ ] Consider a simple website or landing page
+- [ ] Build an email list of past customers for promotions
+- [ ] Explore Instagram for product showcase posts
 
 ---
 
@@ -118,5 +131,5 @@
 
 - [ ] Not started
 - [x] Completed
-- 🔄 In progress
-- ⏸️ Paused/blocked
+- In progress
+- Paused/blocked
